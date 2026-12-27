@@ -2,3 +2,13 @@ Thumbs.db
 desktop.ini
 *.asv
 *.m~
+*.mat
+*.nii*
+*.dcm
+*.log
+*.pem
+*.key
+.env*
+.vscode/
+results/
+datasets/
