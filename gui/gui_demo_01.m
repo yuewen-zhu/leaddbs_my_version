@@ -1,0 +1,26 @@
+function fig = gui_demo_01(visibility)
+if nargin==0, visibility='on'; end
+% 界面复现系列 · 第 1 版：一个空窗口 + 一行标题。
+% 对应原版：lead.m 里 gui_mainfcn 打开 lead.fig 那一步的最小等价物。
+% 本版只做“窗口能出来”，不建任何按钮。
+
+fig = figure('Visible',visibility, ...
+    'Name', 'Welcome to LEAD-DBS', ...      % 窗口标题
+    'NumberTitle', 'off', ...               % 不显示 "Figure 1"
+    'MenuBar', 'none', ...                  % 去掉菜单栏
+    'ToolBar', 'none', ...                  % 去掉工具栏
+    'Color', [1 1 1], ...                   % 白色背景
+    'Units', 'pixels', ...                  % 位置单位：像素
+    'Position', [300 200 900 620], ...      % 左、下、宽、高
+    'Tag', 'figure1');                      % 给窗口一个内部名字
+
+uicontrol(fig, ...
+    'Style', 'text', ...                    % 静态文本
+    'String', 'Welcome to Lead-DBS', ...
+    'Units', 'pixels', ...
+    'Position', [40 560 320 30], ...
+    'FontSize', 14, ...
+    'ForegroundColor', [0.45 0.45 0.45], ...
+    'BackgroundColor', [1 1 1], ...
+    'HorizontalAlignment', 'left');
+end
